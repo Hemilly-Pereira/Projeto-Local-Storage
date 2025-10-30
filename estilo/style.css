@@ -1,0 +1,63 @@
+body{
+    height:100vh;
+    margin:0px;
+    padding:0px;
+    background-color: #CD6090;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formulario{
+    width:400px;
+    padding:20px;
+    height: auto;
+    background-color: rgb(250, 248, 246);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#entradaInput{
+    margin-bottom:50px;
+}
+
+#entrada{
+    height:30ox;
+    width:200px;
+    border-radius: 8px;
+    font-size: 1.0em;
+    margin: 5px;
+}
+
+#botao{
+    width:100px;
+    height: 25px;
+    border-radius: 8px;
+    background-color:#dd8baf;
+    color:black;
+    margin-left:60px;
+    margin-top: 30px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-color:#dd8baf;
+    font-size: 1.0em;
+    cursor: pointer;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#botao:hover{
+    background-color: #CD6090;
+    color:white;
+    border-color: #CD6090;
+}
+
+p{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 1.3em;
+}
