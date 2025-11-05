@@ -2,7 +2,7 @@ body{
     height:100vh;
     margin:0px;
     padding:0px;
-    background-color: #CD6090;
+    background-color: #fe87ba;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     display: flex;
     justify-content: center;
@@ -21,43 +21,48 @@ body{
 }
 
 #entradaInput{
-    margin-bottom:50px;
+    margin-bottom: 50px;
 }
 
 #entrada{
-    height:30ox;
-    width:200px;
-    border-radius: 8px;
+    height: 25px;
+    width: 300px;
+    border-radius: 5px;
     font-size: 1.0em;
     margin: 5px;
+    padding: 5px;
+}
+
+#entrada:focus {
+    border-color: #faa3c9; 
+    outline: none;
+    box-shadow: none; 
 }
 
 #botao{
-    width:100px;
-    height: 25px;
+    width: 100px;
+    height: 35px;
     border-radius: 8px;
-    background-color:#dd8baf;
-    color:black;
-    margin-left:60px;
+    background-color: #fe87ba;
+    color: #fff;
+    margin-left: 105px;
     margin-top: 30px;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    border-color:#dd8baf;
-    font-size: 1.0em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    font-size: 1.1em;
     cursor: pointer;
-    
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 #botao:hover{
-    background-color: #CD6090;
+    background-color: #ff549e;
     color:white;
-    border-color: #CD6090;
 }
 
 p{
     margin-top: 40px;
     text-align: center;
-    font-size: 1.3em;
+    font-size: 1.7em;
 }
